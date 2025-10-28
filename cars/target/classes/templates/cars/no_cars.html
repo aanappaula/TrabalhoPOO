@@ -1,0 +1,73 @@
+<html data-theme="light">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="/style.css">
+    <!-- Font Awesome -->
+    <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+            href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
+            rel="stylesheet"
+    />
+    <!-- MDB -->
+    <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/9.2.0/mdb.min.css"
+            rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Carro Aleatório</title>
+</head>
+<body class="bg-dark">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark d-none d-lg-block" style="z-index: 2000;">
+    <div class="container-fluid">
+        <div class="collapse navbar-collapse" id="navbarExample01">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item active">
+                    <a class="nav-link" aria-current="page" href="/">Home</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" aria-current="page" href="/cars">Lista Fixa</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/cars2">Lista BD</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/cars2/aleatorio">Aleatório</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/cars2/agrupado-por-marca">Agrupado</a>
+                </li>
+            </ul>
+
+            <ul class="navbar-nav list-inline">
+                <!-- Icons -->
+                <li class="">
+                    <a class="nav-link" href="/criar-cars">Novo
+                    </a>
+                </li>
+                <li class="">
+                    <a class="nav-link" href="/deletar-cars">Excluir
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Navbar -->
+
+<h1 class="d-flex justify-content-center text-light text-5xl mb-4 p-15">Carro Aleatório</h1>
+<div class="flex flex-col items-center justify-center w-full">
+    <img src="https://cdn.pixabay.com/photo/2016/08/31/20/04/emoticon-1634515_1280.png" alt="Sem Carro" width="400">
+    <p class="text-light mt-4 text-2xl">Não há carros cadastrados</p>
+</div>
+</body>
+</html>
+
+<script
+        type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/9.2.0/mdb.umd.min.js"
+></script>

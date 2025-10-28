@@ -1,0 +1,154 @@
+<html data-theme="light">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="/style.css">
+    <!-- Font Awesome -->
+    <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+            href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
+            rel="stylesheet"
+    />
+    <!-- MDB -->
+    <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/9.2.0/mdb.min.css"
+            rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Criar um novo Carro</title>
+</head>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark d-none d-lg-block" style="z-index: 2000;">
+    <div class="container-fluid">
+        <div class="collapse navbar-collapse" id="navbarExample01">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item active">
+                    <a class="nav-link" aria-current="page" href="/">Home</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" aria-current="page" href="/cars">Lista Fixa</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/cars2">Lista BD</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/cars2/aleatorio">Aleatório</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/cars2/agrupado-por-marca">Agrupado</a>
+                </li>
+            </ul>
+
+            <ul class="navbar-nav list-inline">
+                <!-- Icons -->
+                <li class="">
+                    <a class="nav-link" href="/criar-cars">Novo
+                    </a>
+                </li>
+                <li class="">
+                    <a class="nav-link" href="/deletar-cars">Excluir
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Navbar -->
+<body class="bg-dark">
+<h1 class="d-flex justify-content-center text-light text-5xl mb-4 p-15">Criar um novo carro</h1>
+<!--Section: Content-->
+<section class="mb-5">
+
+    <div class="row d-flex justify-content-center">
+        <div class="col-md-6">
+            <form th:action="@{/cars2/criar}" method="post" th:object="${criarCarsRequest}">
+
+                <!-- Marca e Modelo -->
+                <div class="row mb-4">
+                    <div class="col">
+                        <div class="form-floating mb-2">
+                            <input type="text" id="marca" th:field="*{marca}" class="form-control bg-white" required />
+                            <label class="form-label" for="marca">Marca</label>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="form-floating mb-2">
+                            <input type="text" id="modelo" th:field="*{modelo}" class="form-control bg-white" required />
+                            <label class="form-label" for="modelo">Modelo</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ano e Cor -->
+                <div class="row mb-4">
+                    <div class="col">
+                        <div class="form-floating mb-2">
+                            <input type="number" id="ano" th:field="*{ano}" class="form-control bg-white" required />
+                            <label class="form-label" for="ano">Ano</label>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="form-floating mb-2">
+                            <input type="text" id="cor" th:field="*{cor}" class="form-control bg-white" />
+                            <label class="form-label" for="cor">Cor</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placa e Combustível -->
+                <div class="row mb-4">
+                    <div class="col">
+                        <div class="form-floating mb-2">
+                            <input type="text" id="placa" th:field="*{placa}" class="form-control bg-white" />
+                            <label class="form-label" for="placa">Placa</label>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="form-floating mb-2">
+                            <input type="text" id="tipoCombustivel" th:field="*{tipoCombustivel}" class="form-control bg-white" />
+                            <label class="form-label" for="tipoCombustivel">Combustível</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Preço e Foto -->
+                <div class="row mb-4">
+                    <div class="col">
+                        <div class="form-floating mb-2">
+                            <input type="number" step="0.01" id="preco" th:field="*{preco}" class="form-control bg-white" />
+                            <label class="form-label" for="preco">Preço</label>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="form-floating mb-2">
+                            <input type="text" id="fotoUrl" th:field="*{fotoUrl}" class="form-control bg-white" placeholder="https://..." />
+                            <label class="form-label" for="fotoUrl">Foto</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botões -->
+                <div class="d-flex justify-content-center pt-4">
+                    <a href="/cars" class="btn btn-warning me-3">Cancelar</a>
+                    <button type="submit" class="btn btn-primary">Salvar</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</section>
+
+<!--Section: Content-->
+<div th:if="${erro}" class="text-red-500 mb-3">
+    <p th:text="${erro}"></p>
+</div>
+</body>
+</html>
+
+<script
+        type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/9.2.0/mdb.umd.min.js"
+></script>

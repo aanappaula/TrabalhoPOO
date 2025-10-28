@@ -1,0 +1,46 @@
+ #introCarousel,
+    .carousel-inner,
+    .carousel-item,
+    .carousel-item.active {
+      height: 100vh;
+    }
+
+    .carousel-item:nth-child(1) {
+      background-image: url('https://webneel.com/wallpaper/sites/default/files/images/05-2013/car%20wallpaper.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center center;
+    }
+
+    .carousel-item:nth-child(2) {
+      background-image: url('https://img.freepik.com/free-photo/futuristic-car-illustration_23-2151685424.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center center;
+    }
+
+    .carousel-item:nth-child(3) {
+      background-image: url('https://cdn.artstation.com/p/thumbnails/001/872/357/thumb.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center center;
+    }
+
+    /* Height for devices larger than 576px */
+    @media (min-width: 992px) {
+      #introCarousel {
+        margin-top: -58.59px;
+      }
+    }
+
+    .navbar .nav-link {
+      color: #fff !important;
+    }
+ html, body {
+        min-height: 100vh;
+        background-color: #1a1a1a;
+ }
+ .ana {
+ padding-top: 15px;
+ }
+
